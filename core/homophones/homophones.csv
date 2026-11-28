@@ -53,6 +53,7 @@ basis,bases
 basque,bask
 be,bee
 beach,beech
+been,bin,ben
 bear,bare
 beat,beet
 been,bin
@@ -320,6 +321,10 @@ kernel,colonel
 knickers,nickers
 knit,nit
 knock,nock
+known,non
+no,know
+coy,koi
+crawl,kraal
 knows,nose
 lacks,lax
 laid,lade
@@ -370,6 +375,7 @@ matter,madder
 mayor,mare
 maze,maize
 mean,mien
+mecca,mecha
 meet,meat,mete
 metal,medal,meddle,mettle
 meteor,meatier
@@ -470,6 +476,7 @@ primer,primmer
 prince,prints
 principle,principal
 profit,prophet
+profits,prophets
 pros,prose
 pull,pool
 quartz,quarts
@@ -649,11 +656,10 @@ we've,weave
 wears,where's,wares
 week,weak
 weekly,weakly
-were,whir,we're
+were,whir,where,wear,ware
 wet,whet
 whale,wail,wale
 wheeled,wield
-where,wear,ware
 whether,weather,wether
 whether,weather
 which,witch
@@ -667,6 +673,8 @@ with,width
 word,whirred
 world,whirled,whorled
 worn,warn
+rack,wrack
+ridden,written
 would,wood
 wrap,rap
 wrapped,rapped,rapt

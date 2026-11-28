@@ -15,7 +15,7 @@ class Language:
 # here which have a supported language mode; that's why there are so many
 # commented out entries.
 code_languages = [
-    # Language("assembly", "assembly", ["asm", "s"]),
+    Language("assembly", "assembly", ["asm", "s"]),
     # Language("bash", "bash", ["sh", "bashbook"]),
     Language("batch", "batch", ["bat"]),
     Language("c", "see", ["c", "h"]),
@@ -50,6 +50,7 @@ code_languages = [
     Language("snippet", "snippet", ["snippet"]),
     Language("sql", "sql", ["sql"]),
     Language("stata", "stata", ["do", "ado"]),
+    Language("swift", "swift", ["swift"]),
     Language("talon", "talon", ["talon"]),
     Language("talonlist", "talon list", ["talon-list"]),
     Language("terraform", "terraform", ["tf"]),

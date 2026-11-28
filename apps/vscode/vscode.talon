@@ -266,6 +266,8 @@ replace here:
 
 hover show: user.vscode("editor.action.showHover")
 
+context show: user.vscode("editor.action.showContextMenu")
+
 join lines: user.vscode("editor.action.joinLines")
 
 full screen: user.vscode("workbench.action.toggleFullScreen")

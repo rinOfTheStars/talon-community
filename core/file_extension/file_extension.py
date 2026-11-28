@@ -55,6 +55,7 @@ _file_extensions_defaults = {
     "dot zip": ".zip",
     "tot csv": ".csv",
     "totssv": ".csv",
+    "dot swift": ".swift",
 }
 
 ctx = Context()
